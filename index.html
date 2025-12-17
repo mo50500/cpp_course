@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>C++ Core: от синтаксиса до проекта</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/modules.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <script src="js/animations.js"></script>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <nav class="nav">
+                <div class="logo">C++ Core</div>
+                <ul class="nav-links">
+                    <li><a href="#home" class="nav-link active">Главная</a></li>
+                    <li><a href="#program" class="nav-link">Программа</a></li>
+                    <li><a href="#instructors" class="nav-link">Преподаватели</a></li>
+                    <li><a href="#pricing" class="nav-link">Цены</a></li>
+                    <li><a href="#contact" class="nav-link">Контакты</a></li>
+                </ul>
+                <button class="btn btn-primary">Записаться</button>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-background"></div>
+        <div class="container">
+            <div class="hero-content">
+                <h1>Стань востребованным C++ разработчиком за 3 месяца</h1>
+                <p>Освойте один из самых мощных языков программирования с нуля до профессионального уровня</p>
+                <a href="#program" class="btn btn-primary btn-lg">Начать обучение</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about">
+        <div class="container">
+            <h2 class="section-title">О курсе</h2>
+            <div class="features">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <h3>Для начинающих</h3>
+                    <p>Пошаговое обучение с основ синтаксиса до продвинутых концепций</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-gamepad"></i>
+                    </div>
+                    <h3>GameDev</h3>
+                    <p>Создание игр с использованием C++ и популярных игровых движков</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-microchip"></i>
+                    </div>
+                    <h3>Системное программирование</h3>
+                    <p>Работа с памятью, многопоточность и низкоуровневое программирование</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Program Section -->
+    <section class="program" id="program">
+        <div class="container">
+            <h2 class="section-title">Программа курса</h2>
+            <div class="accordion">
+                <div class="accordion-item">
+                    <div class="accordion-header">
+                        <h3>Модуль 1: Основы C++ и работа с памятью</h3>
+                        <span class="accordion-icon">+</span>
+                    </div>
+                    <div class="accordion-content">
+                        <ul>
+                            <li>Введение в C++ и настройка среды разработки</li>
+                            <li>Базовый синтаксис и типы данных</li>
+                            <li>Управляющие конструкции и функции</li>
+                            <li>Указатели и ссылки</li>
+                            <li>Работа с динамической памятью</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <div class="accordion-header">
+                        <h3>Модуль 2: Объектно-ориентированное программирование</h3>
+                        <span class="accordion-icon">+</span>
+                    </div>
+                    <div class="accordion-content">
+                        <ul>
+                            <li>Классы и объекты</li>
+                            <li>Наследование и полиморфизм</li>
+                            <li>Инкапсуляция и абстракция</li>
+                            <li>Шаблоны классов и функций</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <div class="accordion-header">
+                        <h3>Модуль 3: Стандартная библиотека шаблонов (STL)</h3>
+                        <span class="accordion-icon">+</span>
+                    </div>
+                    <div class="accordion-content">
+                        <ul>
+                            <li>Контейнеры STL (векторы, списки, отображения)</li>
+                            <li>Алгоритмы и итераторы</li>
+                            <li>Лямбда-выражения</li>
+                            <li>Умные указатели</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <div class="accordion-header">
+                        <h3>Модуль 4: Многопоточное и асинхронное программирование</h3>
+                        <span class="accordion-icon">+</span>
+                    </div>
+                    <div class="accordion-content">
+                        <ul>
+                            <li>Потоки и процессы</li>
+                            <li>Синхронизация потоков</li>
+                            <li>Атомарные операции</li>
+                            <li>Асинхронное программирование с std::async</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <div class="accordion-header">
+                        <h3>Модуль 5: Работа с вводом/выводом и файлами</h3>
+                        <span class="accordion-icon">+</span>
+                    </div>
+                    <div class="accordion-content">
+                        <ul>
+                            <li>Потоки ввода/вывода</li>
+                            <li>Работа с файлами</li>
+                            <li>Сериализация данных</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <div class="accordion-header">
+                        <h3>Модуль 6: Финальный проект</h3>
+                        <span class="accordion-icon">+</span>
+                    </div>
+                    <div class="accordion-content">
+                        <ul>
+                            <li>Разработка собственного проекта под руководством ментора</li>
+                            <li>Code review и рефакторинг</li>
+                            <li>Подготовка к собеседованию</li>
+                            <li>Защита проекта</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Instructors Section -->
+    <section class="instructors" id="instructors">
+        <div class="container">
+            <h2 class="section-title">Наши преподаватели</h2>
+            <div class="instructors-grid">
+<div class="instructor-card">
+                    <img src="https://i.ibb.co/MkGMtLYk/krasivyi-borodatyi-paren-poziruet-u-beloi-steny.jpg" alt="Новый преподаватель" class="instructor-img">
+                    <h3>Иван Иванов</h3>
+                    <p class="instructor-title">Lead C++ Developer</p>
+                    <p class="instructor-exp">Опыт работы: 6+ лет</p>
+                    <p>Специализация: системное программирование, оптимизация</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-github"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="instructor-card">
+                    <img src="https://i.ibb.co/jPYnq8jp/portret-molodoi-kommersantki-derza-eyeglasses-v-ruke-protiv-serogo-fona.jpg" alt="Мария Иванова" class="instructor-img">
+                    <h3>Мария Иванова</h3>
+                    <p class="instructor-title">C++ Tech Lead в GameDev Studio</p>
+                    <p class="instructor-exp">Опыт работы: 10+ лет</p>
+                    <p>Специализация: Game Development, компьютерная графика</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-github"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="pricing" id="pricing">
+        <div class="container">
+            <h2 class="section-title">Тарифы</h2>
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <h3>Basic</h3>
+                    <div class="price">29 990₽</div>
+                    <ul class="features-list">
+                        <li>Доступ к лекциям</li>
+                        <li>Практические задания</li>
+                        <li>Доступ к чату студентов</li>
+                        <li>Сертификат об окончании</li>
+                    </ul>
+                    <button class="btn btn-outline btn-block">Выбрать тариф</button>
+                </div>
+                <div class="pricing-card featured">
+                    <div class="popular-tag">Популярный</div>
+                    <h3>Pro</h3>
+                    <div class="price">49 990₽</div>
+                    <ul class="features-list">
+                        <li>Всё из тарифа Basic</li>
+                        <li>Проверка домашних заданий</li>
+                        <li>Доступ к закрытым вебинарам</li>
+                        <li>Разбор кода с ментором</li>
+                        <li>Помощь с резюме</li>
+                    </ul>
+                    <button class="btn btn-primary btn-block">Выбрать тариф</button>
+                </div>
+                <div class="pricing-card">
+                    <h3>Career</h3>
+                    <div class="price">79 990₽</div>
+                    <ul class="features-list">
+                        <li>Всё из тарифа Pro</li>
+                        <li>Индивидуальные консультации</li>
+                        <li>Подготовка к собеседованиям</li>
+                        <li>Рекомендации для работодателей</li>
+                        <li>Гарантия трудоустройства</li>
+                    </ul>
+                    <button class="btn btn-outline btn-block">Выбрать тариф</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <h2>Получить бесплатный урок</h2>
+                    <p>Оставьте заявку, и мы отправим вам на почту бесплатный урок по основам C++</p>
+                    <div class="contact-details">
+                        <p><i class="fas fa-envelope"></i> info@cppcore.ru</p>
+                        <p><i class="fas fa-phone"></i> +7 (999) 123-45-67</p>
+                        <p><i class="fas fa-map-marker-alt"></i> Москва, ул. Программистов, 42</p>
+                    </div>
+                </div>
+                <form id="freeLessonForm" class="contact-form">
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" placeholder="Ваше имя" required>
+                        <span class="error-message"></span>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" placeholder="Email" required>
+                        <span class="error-message"></span>
+                    </div>
+                    <div class="form-group">
+                        <div class="phone-input-container">
+                            <span class="phone-prefix">+7</span>
+                            <input type="tel" id="phone" name="phone" placeholder="(999) 123 45 67" required>
+                        </div>
+                        <span class="error-message"></span>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block">Получить урок</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">C++ Core</div>
+                <div class="footer-links">
+                    <h4>Навигация</h4>
+                    <ul>
+                        <li><a href="#home">Главная</a></li>
+                        <li><a href="#program">Программа</a></li>
+                        <li><a href="#instructors">Преподаватели</a></li>
+                        <li><a href="#pricing">Цены</a></li>
+                        <li><a href="#contact">Контакты</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Контакты</h4>
+                    <p>Email: info@cppcore.ru</p>
+                    <p>Телефон: +7 (999) 123-45-67</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-vk"></i></a>
+                        <a href="#"><i class="fab fa-telegram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 C++ Core. Все права защищены.</p>
+                <div class="legal-links">
+                    <a href="#">Политика конфиденциальности</a>
+                    <a href="#">Условия использования</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/accordion.js"></script>
+    <script src="js/form.js"></script>
+</body>
+</html>
